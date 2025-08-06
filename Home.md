@@ -230,17 +230,8 @@ Mami Koka is more than a job app—it’s a socio-economic empowerment platform.
 
 
 
----
 
-Let me know if you want:
 
-A pitch deck or slide design for investors
-
-A landing page mockup
-
-A business model canvas
-
-Or an app UI prototype based on this description
 
 
 Ready when you are!
